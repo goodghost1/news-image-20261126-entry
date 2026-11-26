@@ -1,0 +1,217 @@
+{
+  "date": "2026-11-26",
+  "edition": "news-image-20261126",
+  "heroes": [
+    {
+      "badge": "CONFIRMED",
+      "headline": "EU leaders clash over €1.58tn budget, €45bn Ukraine loan",
+      "icon": "summit",
+      "outlet": "Reuters / AP",
+      "stat": "€1.58TN",
+      "summary": "All 27 leaders meet in Brussels for a two-day summit; Merz threatens a budget veto unless all back the Ukraine loan, while Hungary, Slovakia, Czechia and Bulgaria want opt-outs. No deal before Dec 17-18.",
+      "url": "https://www.reuters.com/world/europe/eu-leaders-clash-over-budget-ukraine-loan-2026-11-26/"
+    },
+    {
+      "badge": "CONFIRMED",
+      "headline": "Houthi missiles at Riyadh shot down overnight",
+      "icon": "shield",
+      "outlet": "Xinhua / Rigzone",
+      "stat": "2 MISSILES DOWN",
+      "summary": "The Saudi-led coalition says it intercepted two ballistic missiles aimed at Riyadh plus a cruise missile, with no casualties. It follows Wednesday's strikes on Jeddah and Jazan ports and drones over Ras Tanura.",
+      "url": "https://www.rigzone.com/news/houthi_missiles_aimed_at_riyadh_intercepted-2026-11-26/"
+    },
+    {
+      "badge": "CONFIRMED",
+      "headline": "Asia rebounds after rout: Nikkei +0.9% to 57,499",
+      "icon": "chart",
+      "outlet": "Associated Press",
+      "stat": "57,499",
+      "summary": "Nikkei +0.86% to 57,499.16, Hang Seng +1.2%, Taiex +2.5%, Kospi +0.29% after Wednesday's 6.2% plunge. SoftBank +7.3%, Kioxia +12.6%; Shanghai flat, Sensex +0.3%.",
+      "url": "https://apnews.com/article/asia-stocks-markets-2026-11-26/"
+    }
+  ],
+  "numbered": [
+    {
+      "badge": "CONFIRMED",
+      "headline": "13 dead, 13 trapped in Bogor mine",
+      "icon": "helmet",
+      "outlet": "Reuters",
+      "stat": "13 DEAD",
+      "summary": "Rescuers resume the search for 13 miners 100m down in two flooded shafts at an illegal gold mine; 26 were trapped Monday, 11 escaped, 325 rescuers pumping water.",
+      "url": "https://www.reuters.com/world/asia-pacific/bogor-mine-flood-rescue-2026-11-26/"
+    },
+    {
+      "badge": "REPORTED",
+      "headline": "113 drones and missiles hit Ukraine overnight",
+      "icon": "bolt",
+      "outlet": "Ukrainian Air Force",
+      "stat": "113 DRONES",
+      "summary": "Russia fires Iskander-M, Tsirkon and S-400 missiles plus 113 drones, 76 jet-powered; defences down 87 by 08:00, impacts at 20 sites, Kryvyi Rih loses power, heat and water.",
+      "url": "https://h.ua/story/ukraine-air-force-november-26-2026/"
+    },
+    {
+      "badge": "CONFIRMED",
+      "headline": "9 killed in Gaza overnight, ceasefire in tatters",
+      "icon": "flame",
+      "outlet": "Reuters / AP",
+      "stat": "9 KILLED",
+      "summary": "Strikes kill Hamas deputy education minister Khaled Abu Nada and his wife in Deir al-Balah plus six in Gaza City, a third straight night of attacks despite a one-year-old ceasefire.",
+      "url": "https://www.reuters.com/world/middle-east/gaza-strikes-november-26-2026/"
+    },
+    {
+      "badge": "CLAIM",
+      "headline": "Iran says 2 tankers hit mines in Hormuz",
+      "icon": "ship",
+      "outlet": "Reuters",
+      "stat": "2 TANKERS",
+      "summary": "Revolutionary Guards say two tankers exploded on mines north of Oman's Khasab, one a supertanker with 2m barrels; UKMTO separately reports a blast near a tanker off Dubai, crew safe.",
+      "url": "https://www.reuters.com/world/middle-east/hormuz-tankers-mines-2026-11-26/"
+    },
+    {
+      "badge": "CONFIRMED",
+      "headline": "Congo Ebola passes 12,000 cases",
+      "icon": "cross",
+      "outlet": "Reuters",
+      "stat": "12,021",
+      "summary": "Confirmed cases reach 12,021 with 5,904 deaths, the second-largest outbreak on record; fighting in Ituri forces responders out, a dozen trapped three days in Akwe hospital.",
+      "url": "https://www.reuters.com/world/africa/congo-ebola-cases-2026-11-26/"
+    },
+    {
+      "badge": "CONFIRMED",
+      "headline": "Bank of Korea hikes to 3.25%, Kospi fades",
+      "icon": "coin",
+      "outlet": "Reuters",
+      "stat": "3.25%",
+      "summary": "Third hike since July lifts the rate to its highest since Oct 2024; Kospi spikes 2.6% intraday to 4,818 then fades to +0.29% at 4,711 as more hikes are signalled.",
+      "url": "https://www.reuters.com/world/asia-pacific/bok-rate-hike-2026-11-26/"
+    },
+    {
+      "badge": "CONFIRMED",
+      "headline": "Japan opposition files censure motion vs Seki",
+      "icon": "gavel",
+      "outlet": "Xinhua",
+      "stat": "VOTE FRI",
+      "summary": "Eight parties file a motion against Education Minister Seki over bureaucrats briefed at a 90,000-yen fundraising party; vote Friday, and passage could stall the food tax-cut bill.",
+      "url": "https://english.news.cn/20261126/japan-censure-motion-seki/"
+    },
+    {
+      "badge": "CONFIRMED",
+      "headline": "LeBron's first 76ers triple-double: 25-12-10",
+      "icon": "ball",
+      "outlet": "Reuters / AP",
+      "stat": "25-12-10",
+      "summary": "LeBron, 41, posts 25 points, 12 assists and 10 rebounds as the 76ers beat Miami 111-104, snapping the Heat's seven-game win streak; oldest triple-double in NBA history.",
+      "url": "https://www.reuters.com/sports/basketball/lebron-james-first-sixers-triple-double-helps-cool-off-heat--flm-2026-11-26/"
+    },
+    {
+      "badge": "OFFICIAL",
+      "headline": "Chess Game 3 tonight: Sindarov White, 1-1",
+      "icon": "chess",
+      "outlet": "Chess.com / FIDE",
+      "stat": "1-1 · G3",
+      "summary": "Game 3 in Geneva starts 15:00 CET with challenger Sindarov holding White against champion Gukesh; level 1-1 after two draws, first to 7.5 points takes the $2.5m fund.",
+      "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-3"
+    },
+    {
+      "badge": "CONFIRMED",
+      "headline": "Thanksgiving storm postpones Macy's 100th parade",
+      "icon": "star",
+      "outlet": "NPR",
+      "stat": "100TH",
+      "summary": "A coastal storm floods the US East Coast with 3-4.5 ft of water and cancels hundreds of flights; the 100th Macy's parade moves to Saturday, the first time ever off Thanksgiving.",
+      "url": "https://www.npr.org/2026/11/26/thanksgiving-storm-macys-parade-postponed/"
+    }
+  ],
+  "also": [
+    {"badge": "CONFIRMED", "headline": "Europe surges in early trade as US shuts for Thanksgiving", "icon": "chart", "outlet": "Associated Press", "region": "Europe", "summary": "DAX +1.8% to 25,131, CAC +1.6% to 8,111, FTSE +1.3% to 10,564 in early trade; Stoxx 600 +1.6% after Wednesday's drop."},
+    {"badge": "CONFIRMED", "headline": "Brent holds at $94.71 after 3.5% jump on Ras Tanura fears", "icon": "flame", "outlet": "Reuters", "region": "Middle East", "summary": "Brent +0.1% to $94.71 by 06:40 GMT, near three-month highs after Wednesday's 3.5% jump; OPEC+ meets Nov 29."},
+    {"badge": "CONFIRMED", "headline": "Gold steadies near $3,575 after plunge to 15-month low", "icon": "coin", "outlet": "Capital Street FX", "region": "World", "summary": "Gold fell below $3,500 to ~$3,426 on hot US PCE and GDP, then snapped back; silver holds near $41."},
+    {"badge": "CONFIRMED", "headline": "Bitcoin reclaims $60,000 on Thanksgiving", "icon": "coin", "outlet": "CoinDesk", "region": "World", "summary": "BTC trades ~$60,500-60,900 after dipping to $57,300; $264m liquidated in 24 hours, mostly shorts; Fear & Greed at 11."},
+    {"badge": "CONFIRMED", "headline": "Trump tariff salvo rattles Asia trade talks", "icon": "scale", "outlet": "Reuters", "region": "North America", "summary": "New Section 301 levies proposed on 14 partners, China facing above 40% in total; hearing Jan 25, implementation at earliest in January."},
+    {"badge": "REPORTED", "headline": "Sensex +0.46% to 84,329 as IT stocks rally", "icon": "chart", "outlet": "MarketCalls", "region": "Asia", "summary": "Nifty +0.25% to 25,885; Nifty IT +3.66%, HCL Tech +6.4% top gainer, while banks and FMCG slip."},
+    {"badge": "CONFIRMED", "headline": "Eisenkot resumes coalition talks with Democrats", "icon": "flag", "outlet": "Reuters", "region": "Middle East", "summary": "Marathon talks resume Thursday morning; his bloc holds 48 of 120 seats, needs 61 by Dec 6; Lieberman pact agreed earlier in the week."},
+    {"badge": "REPORTED", "headline": "Abu Dhabi Ukraine peace talks end with no deal", "icon": "flag", "outlet": "Nexus Europa", "region": "Europe", "summary": "Medinsky insists 'every centimetre of Russian land will be recovered'; Moscow floats NATO non-aggression pacts as strikes cut power in Kharkiv."},
+    {"badge": "CONFIRMED", "headline": "UK doubles social-media unit budget to £25m", "icon": "coin", "outlet": "BBC", "region": "Europe", "summary": "New Media Unit spending jumps from £13.2m to £25m, staff 21 to 43; row over PM Burnham's Nov 9 influencer reception at No 10."},
+    {"badge": "REPORTED", "headline": "France sacks top civil servant over Le Pen leaks", "icon": "gavel", "outlet": "Le Monde", "region": "Europe", "summary": "Hugues Moutouh dismissed over suspected leaks on Le Pen investigations; he denies it, is not indicted; she leads 2027 polls."},
+    {"badge": "REPORTED", "headline": "Trump opens Thanksgiving with rant at NYT reporter", "icon": "star", "outlet": "finwire.io", "region": "North America", "summary": "Early-hours Truth Social posts attack David E. Sanger as a 'lowlife' and list claimed wins, from the border to the 'ONE DAY WIN against Venezuela'."},
+    {"badge": "REPORTED", "headline": "Spain heads to Sunday snap vote, right bloc ahead", "icon": "flag", "outlet": "One Turn", "region": "Europe", "summary": "Final polls: PP ~30.6%, PSOE ~28.1%; PP-Vox 186-194 of 350 seats, above the 176 needed, so Vox could enter government for the first time."},
+    {"badge": "REPORTED", "headline": "Kim inspects nuclear plants, orders tactical rollout", "icon": "bolt", "outlet": "Reuters", "region": "Asia", "summary": "KCNA reports Thursday: Kim toured centrifuge rows and Hwasan-31 warheads, called nuclear status 'absolutely inviolable', his fourth such visit."},
+    {"badge": "CONFIRMED", "headline": "Korea top court upholds Yoon's perjury acquittal", "icon": "scale", "outlet": "Xinhua", "region": "Asia", "summary": "Supreme Court dismisses the special counsel's appeal; first acquittal among Yoon's special-counsel cases over martial-law testimony."},
+    {"badge": "CONFIRMED", "headline": "India marks 77th Constitution Day amid BJP-Congress clash", "icon": "flag", "outlet": "Dainik Jagran", "region": "Asia", "summary": "Modi's op-ed accuses the opposition over OBC quotas and invokes the 1975 Emergency; Congress holds Samvidhan Raksha marches nationwide."},
+    {"badge": "REPORTED", "headline": "India's Congress sues Meta over Gandhi post takedowns", "icon": "scale", "outlet": "Reuters", "region": "Asia", "summary": "Suit says Modi's automated-takedown mandate led Meta to restrict 5.4m+ posts in H1 2026; Congress wants the mandate struck down."},
+    {"badge": "OFFICIAL", "headline": "Taiwan denies TSMC Texas fab tied to Alaska gas deal", "icon": "building", "outlet": "Gate News", "region": "Asia", "summary": "Government says the $22.6bn Texas fab and $4.4bn Alaska pipeline are not linked tariff concessions; chip tariffs already capped at 15%."},
+    {"badge": "REPORTED", "headline": "ASEAN+3 launch cross-border digital payments talks", "icon": "coin", "outlet": "Reuters", "region": "Asia", "summary": "China, Japan, Korea and ASEAN agree a working group in Kyoto, tied to the $240bn Chiang Mai Initiative safety net."},
+    {"badge": "CONFIRMED", "headline": "Korea court strikes ban on foreigners' politics, 6-3", "icon": "scale", "outlet": "Yonhap", "region": "Asia", "summary": "Constitutional Court rules the immigration-law ban violates free expression, sets an end-2028 deadline for revision."},
+    {"badge": "REPORTED", "headline": "CPTPP, ASEAN ministers meet hours after tariff salvo", "icon": "flag", "outlet": "Reuters", "region": "Asia", "summary": "Trade ministers gather in Vietnam for a two-day dialogue as the region weighs Trump's new levies on 14 economies."},
+    {"badge": "REPORTED", "headline": "UK unveils 'Cutting Costs' bill for EU reset", "icon": "building", "outlet": "Press Association", "region": "Europe", "summary": "Burnham introduces the bill to end most post-Brexit food checks and link the UK to the EU ETS; treaties carry a 10-year exit clause."},
+    {"badge": "REPORTED", "headline": "Erdogan receives Libya's Haftar in Ankara", "icon": "flag", "outlet": "Geopolitiki", "region": "Middle East", "summary": "First formal visit marks a thaw after years on opposite sides; ministers, intel chief and top general attend; Erdogan due in Tripoli in December."},
+    {"badge": "REPORTED", "headline": "Genoa low floods Belgrade, 50 cm of Alpine snow", "icon": "flame", "outlet": "Windy.com", "region": "Europe", "summary": "Belgrade gets over a month's rain in 12 hours, streets submerged; 160 weather warnings across 17 countries, 9 of them orange."},
+    {"badge": "CONFIRMED", "headline": "Sinner ruled out of 2027 Australian Open after knee surgery", "icon": "ball", "outlet": "Reuters", "region": "Oceania", "summary": "World No. 2 had minor surgery Tuesday on his iliotibial band; out since defending Wimbledon in July, targets AO 2028 return."},
+    {"badge": "CONFIRMED", "headline": "Wembanyama's 44 in vain as Blazers stun Spurs 116-111", "icon": "ball", "outlet": "Eurohoops", "region": "North America", "summary": "Wemby 44 points and 16 rebounds; Avdija 33, Lillard 29; Rockets' win makes Dallas the first NBA Cup quarter-finalists."},
+    {"badge": "CONFIRMED", "headline": "EuroLeague R14: Olympiacos crush Hapoel 104-79", "icon": "ball", "outlet": "Eurohoops", "region": "Europe", "summary": "Joseph 27 points as Olympiacos rout Hapoel; Real Madrid beat Zalgiris 108-93, Partizan upset Dubai 84-71 for the first time."},
+    {"badge": "CONFIRMED", "headline": "Davis Cup: Norrie puts Britain 1-0 up on Germany", "icon": "ball", "outlet": "Reuters", "region": "Europe", "summary": "Norrie beats Struff 6-3 3-6 6-2 in 1h33m in Bologna; Fery faces Zverev next, winners meet Austria or Spain in Saturday's semi."},
+    {"badge": "CONFIRMED", "headline": "Unbeaten India face Malaysia in hockey semi-final", "icon": "ball", "outlet": "Hockey India", "region": "Asia", "summary": "India 5 wins from 5, 23 goals scored, world No. 4; Deepika tops scoring with 8; semi Friday 19:00 IST, Japan vs China first."},
+    {"badge": "REPORTED", "headline": "South Africa crush Bangladesh by innings and 219 runs", "icon": "ball", "outlet": "VAVEL", "region": "Africa", "summary": "Proteas wrap up the 2nd Test on day four at Centurion, sealing the home series with a day to spare."},
+    {"badge": "CONFIRMED", "headline": "Kenya court: Ebola quarantine site breached constitution", "icon": "cross", "outlet": "Reuters", "region": "Africa", "summary": "50-bed US-backed facility at Laikipia Air Base sparked deadly protests; Kenya has no new case since Oct 19, 42-day countdown running."},
+    {"badge": "REPORTED", "headline": "Sudan accuses UAE, Ethiopia of arming RSF at UN", "icon": "flag", "outlet": "Sudan Horizon", "region": "Africa", "summary": "Envoy cites 81 UAE-origin cargo flights in October, 42 bound for Ethiopia, and a defected RSF officer's testimony on weapons and cash."},
+    {"badge": "REPORTED", "headline": "RSF drone campaign hits 3 Sudan power substations", "icon": "bolt", "outlet": "Al Jazeera", "region": "Africa", "summary": "Eighteen strikes on the power grid in a week cause widespread outages; army reports fresh RSF defections in Damazin."},
+    {"badge": "REPORTED", "headline": "Egypt court adjourns Mada Masr appeal to Dec 30", "icon": "gavel", "outlet": "Al Manassa", "region": "Africa", "summary": "Appeal against a EGP 3m fine and closure order postponed; defence challenges the licensing law; recusal ruling was due Thursday."},
+    {"badge": "REPORTED", "headline": "19 killed in a week of Isiolo-Garissa border clashes", "icon": "flame", "outlet": "Capital FM", "region": "Africa", "summary": "Kenya's cohesion body sounds the alarm over county border violence and calls for tolerance and restraint."},
+    {"badge": "OFFICIAL", "headline": "NFL Thanksgiving triple-header tonight", "icon": "ball", "outlet": "Sports Index", "region": "North America", "summary": "Bears at Lions, Eagles at Cowboys, Chiefs at Bills — all three kick off after this image is drawn; no results yet at build time."}
+  ],
+  "date_check": [
+    {"day": "Wed 25 Nov", "item": "Chess Game 2 draw, Gukesh-Sindarov 20 moves"},
+    {"day": "Tue 24 Nov", "item": "Dow first closes above 50,000 (50,018.70)"},
+    {"day": "Wed 25 Nov", "item": "Houthis claim Ras Tanura refinery attack"},
+    {"day": "Wed 25 Nov", "item": "Shenzhou-24 launch, first foreign astronaut"},
+    {"day": "Wed 25 Nov", "item": "US PCE 3.8% + Q3 GDP revised to 4.3%"},
+    {"day": "Wed 25 Nov", "item": "UCL Wednesday batch: Lille 2-1 Bayern, PSG 2-2 Roma"},
+    {"day": "Mon 23 Nov", "item": "Bogor mine flood begins, 26 trapped"},
+    {"day": "Wed 25 Nov", "item": "India hockey 4-0 Japan, world No. 4"},
+    {"day": "Fri 27 Nov", "item": "EU summit outcome: budget deal, Ukraine loan"},
+    {"day": "Fri 27 Nov", "item": "Japan censure vote on Minister Seki"}
+  ],
+  "timeline": [
+    {"label": "Japan censure motion filed, Tokyo", "utc": "01:00"},
+    {"label": "Ebola passes 12,000 cases, DR Congo", "utc": "05:29"},
+    {"label": "Brent $94.71, Singapore", "utc": "06:40"},
+    {"label": "Ukraine downs 87 of 113 drones", "utc": "08:00"},
+    {"label": "UK 'Cutting Costs' bill introduced", "utc": "08:06"},
+    {"label": "Chess Game 3 begins, Geneva", "utc": "14:00"},
+    {"label": "NFL Thanksgiving triple-header kicks off", "utc": "17:30"}
+  ],
+  "numbers": [
+    {"label": "EU budget fight", "value": "€1.58tn"},
+    {"label": "Brent, Thursday", "value": "$94.71"},
+    {"label": "Russian drones overnight", "value": "113"},
+    {"label": "Ebola cases, DR Congo", "value": "12,021"},
+    {"label": "Nikkei close", "value": "57,499"},
+    {"label": "Bogor miners dead", "value": "13"},
+    {"label": "Bank of Korea rate", "value": "3.25%"},
+    {"label": "Wembanyama points", "value": "44"},
+    {"label": "Bitcoin reclaims", "value": "$60,000"},
+    {"label": "Macy's parade, postponed", "value": "100th"}
+  ],
+  "regions": {"Africa": 7, "Asia": 14, "Europe": 12, "Latin America": 0, "Middle East": 6, "North America": 6, "Oceania": 1, "World": 2},
+  "refresh_watch": [
+    {"item": "EU extraordinary summit day 2 (Fri 27 Nov): budget / Ukraine loan outcome, conclusions, ECB succession"},
+    {"item": "Chess Game 3 result (Thu 26 Nov evening, Geneva) + Game 4 scheduling"},
+    {"item": "Europa League Matchday 5 Thursday results — use ONLY official UEFA scores (fake result graphics circulated on social media)"},
+    {"item": "NFL Thanksgiving triple-header results: Bears-Lions, Eagles-Cowboys, Chiefs-Bills"},
+    {"item": "European Thursday closes (DAX, CAC, FTSE, Stoxx 600) — build used early-trade levels only"},
+    {"item": "US markets reopen Friday (Black Friday session) + any tariff reaction"},
+    {"item": "Bogor mine toll final: Reuters 13 dead / 13 trapped vs later AP 16 dead / 10 trapped — confirm which stands Friday"},
+    {"item": "Japan censure vote Friday 27 Nov (plenary, upper house) + Takaichi tax-cut bill fallout"},
+    {"item": "India vs Malaysia women's hockey semi-final Fri 27 Nov 19:00 IST (and Japan vs China 16:30 IST)"},
+    {"item": "Mada Masr recusal ruling on Judge Mohamed Mubarak — due Thu 26 Nov, no outcome found at build time"},
+    {"item": "Houthi-Saudi escalation: retaliation, Ras Tanura damage assessment, Jeddah/Jazan follow-up"},
+    {"item": "Hormuz tanker-mine claims: independent verification of the two tankers / UKMTO blast off Dubai"},
+    {"item": "Brent + WTI Friday closes and OPEC+ meeting Sun 29 Nov positioning"},
+    {"item": "Gold Friday close (after Thursday's snapback to ~$3,575) + silver"},
+    {"item": "Bitcoin Friday level (held $60,000 Thursday?) + Ether"},
+    {"item": "Davis Cup quarter-final outcome (Britain vs Germany) + semi-final line-up"},
+    {"item": "Spain snap election Sun 29 Nov: final campaign day, any Friday development"},
+    {"item": "Sinner / Australian Open 2027 reaction + any Friday tennis news"}
+  ],
+  "refresh_log": []
+}
