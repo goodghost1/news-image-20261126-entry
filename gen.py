@@ -348,8 +348,8 @@ def red_band(d, y):
 
 def subhead(d, y):
     fnt = load_font(False, 18)
-    text = ("EU leaders clash over a €1.58tn budget — Houthi missiles shot "
-            "down over Riyadh — Asia rebounds as the Nikkei climbs to 57,499.")
+    text = ("EU summit ends early with no budget deal — Houthis hit a "
+            "Jazan refinery — Asia rebounds as the Nikkei climbs to 57,499.")
     for line in wrap_to(d, text, fnt, CW, 2):
         d.text((EDGE, y), line, font=fnt, fill=INK)
         y += 21
